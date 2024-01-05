@@ -7,5 +7,5 @@
     - ごく簡単な説明
         1. VSCodeで、ウィンドウにMarkdownファイルを表示させている状態で、`ターミナル`＞`新しいターミナル`を選択、ウィンドウ下部にターミナルを表示させる。
         1. その状態で、コントロール＋クリックでサブメニューを表示させ、`vivliostyle cli helper`＞`install update vivliostyle cli`を選択
-        1. 同様に`vivliostyle cli helper＞これビルド`を選択
+        1. 同様に`vivliostyle cli helper`＞`これビルド`を選択
         1. Chromiumが起動し、プレビューが表示される
