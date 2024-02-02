@@ -54,11 +54,39 @@ html {
 
 ## kobo
 
-- [kobo-iPhone](https://photos.google.com/share/AF1QipOqX38fNfdG060xHsqG-1F5dBpppajLdjwTmRySo6XU84_vKf3_oq30nhNfMqg0QA?key=MHZYX0ExTzdPVm1mdEZYS2RmMHNCREUzSU1mVkZn)
-- [kobo-macOS-1](https://cdn.discordapp.com/attachments/1052204695998955571/1201542636151001138/2024-01-29_23.56.40.png?ex=65ca32c8&is=65b7bdc8&hm=556467f5e35789456b86ff095bf859a53c2167b440d63a601a857801d74eb02b&)
-- [kobo-macOS-2](https://cdn.discordapp.com/attachments/1052204695998955571/1201543741123596328/2024-01-30_0.04.15.png?ex=65ca33cf&is=65b7becf&hm=49fbb0258c58b26a8846cc3fe9bb955a9a38a99f2eb84af3695372aaf40c4c03&)
-- [kobo-macOS-3](https://cdn.discordapp.com/attachments/1052204695998955571/1201549163125559467/CSSFontLevel3.png?ex=65ca38dc&is=65b7c3dc&hm=52c1f3ce5c2a0dc73385399655bfc290c4c7da7241d54d9776226c4b60493ef3&)
-- [kobo-macOS-4](https://cdn.discordapp.com/attachments/1052204695998955571/1201557164507017316/CSSLogicalProp_aValsLevel1.png?ex=65ca404f&is=65b7cb4f&hm=1652383663c7c9e7a92f40f3a2e7c523bc1f60afcf01044ca7747c1515f3481d&)
+- 承知しました。2つめのテスト画面をアップします。画像でOKとあってもOKではないパターンがあれば教えてください。（[2024/01/30 @Wabun001 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1201542636427813073)）
+  - [kobo-macOS-1](https://cdn.discordapp.com/attachments/1052204695998955571/1201542636151001138/2024-01-29_23.56.40.png?ex=65ca32c8&is=65b7bdc8&hm=556467f5e35789456b86ff095bf859a53c2167b440d63a601a857801d74eb02b&)
+  - OKの前に中黒が2つあるもの、OKの文字が縦になっているもの、があります。中黒が1つ、あるいは2つだけあるものはNGとしますが、問題あれば教えてください。
+  - [kobo-macOS-2](https://cdn.discordapp.com/attachments/1052204695998955571/1201543741123596328/2024-01-30_0.04.15.png?ex=65ca33cf&is=65b7becf&hm=49fbb0258c58b26a8846cc3fe9bb955a9a38a99f2eb84af3695372aaf40c4c03&)
+- OKの前に中黒が2つあるもの、OKの文字が縦になっているものもOKとしてください。（[2024/01/30 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1201544935371964506)）
+- 「参考に」と書かれている「コロン1つの形式」の部分は表に記載しなくて良いでしょうか。（[2024/01/30 @Wabun001 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1201545042070868048)）
+- 不要です。コロン2つがNGでコロン1つの旧形式だけOKという実装があるかもしれないと思ってこの参考を入れてました。（[2024/01/30 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1201545528215871538)）
+- 赤枠部分で、等幅フォントになっているか微妙なのはOKでしょうか？（[2024/01/30 @Wabun001 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1201549163310100610)）
+  - [kobo-macOS-3](https://cdn.discordapp.com/attachments/1052204695998955571/1201549163125559467/CSSFontLevel3.png?ex=65ca38dc&is=65b7c3dc&hm=52c1f3ce5c2a0dc73385399655bfc290c4c7da7241d54d9776226c4b60493ef3&)
+- この「@font-face ルール」のテストは、微妙ですね。上の行は font-family: monospace; を指定して、下の行は font-family: "test", monospace; を指定し @font-face で "test" を "CrimsonText" フォントに割り当ててます。見たところ、正しく "CrimsonText" のフォントになっているようなので、「OK」としてよいでしょう。（[2024/01/30 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1201717930526789662)）
+- 微妙に枠の天地のサイズと文字の上下位置が違うものはNGですか？（[2024/01/30 @Wabun001 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1201557164716740648)）
+  - [kobo-macOS-4](https://cdn.discordapp.com/attachments/1052204695998955571/1201557164507017316/CSSLogicalProp_aValsLevel1.png?ex=65ca404f&is=65b7cb4f&hm=1652383663c7c9e7a92f40f3a2e7c523bc1f60afcf01044ca7747c1515f3481d&)
+- はい、NGです。「論理プロパティ block-size」のテストに不備があり、実際はblock-sizeが機能していないのに、上下のボックスが同じ大きさになる場合があることが分かりました。他の論理プロパティがすべてNGでblock-sizeだけがOKになっているものは、誤判定です。すみません。（[2024/01/30 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1201718194981830667)）
+- Selectors Level 4のテストはVoyagerでエラーが起きてテストできなかったので、epubcsstest_voyagerでは削除しています。Voyager以外ではエラーなくテストできるかもしれませんが、独自エンジンで実装されている可能性はまずないので、テストしなくてよいでしょう。（[2024/01/30 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1201830534599430175)）
+-　「EPUBリーダー表示チェック」に記入されたkoboの再テストの結果（J列）を、「viewer-test-2023表作成用」にどう反映させるか質問です。<br/>1. J列だけをkoboのテスト結果とする<br/>2. 他の列も勘案する
+- まず、Koboは、iOS・Android版はモダンブラウザ系で、それ以外は独自エンジンで分かれているので、それらは別の扱いにする必要があります。<br/>今回のepubcsstest_voyger.epubで再テストされたMac版の結果と以前のepubcsstest.epubでのMac版のテスト結果を比べると、ほとんど一致しています。違いは以下のみ：<br/>
+「::first-line 擬似要素」の結果がNGからOKに変わっている。この理由は、前のテストのNGは誤判定だったことです。前のテストではCSSのvisivilityプロパティを使って「OK」の表示・非表示を変えてるのに対して新しいテストではcolorプロパティを使ってます。この擬似要素で有効なプロパティには制限があると仕様に書かれています：<br/>https://drafts.csswg.org/selectors-3/#first-formatted-line<br/>これによると、colorは有効ですが、visibilityはそうではありません。UAによっては他のプロパティも適用されるとあるので、モダンブラウザではOKになるけれど、独自エンジンのKoboでは::first-line擬似要素にcolorは有効でvisibilityは無効なために、前のテストでNG（誤判定）で新しいテストでOK（正しい判定）になったということです。
+  - 「@font-face ルール」（「N/A」になってる）についてはすでに回答したとおり、このテスト結果は「OK」と判定できます。したがって前のテストの結果の「OK」と同じです。
+  - 「isolation プロパティ」のテストはその前の「mix-blend-mode プロパティ」がNGであれば意味がないので前のテストも今回のも「N/A」です。
+  - 「論理プロパティ block-size」についてはすでに回答したとおり「OK」は誤判定で実際は前のテスト結果と同じ「NG」です。
+  - 「論理プロパティ max-block-size」についてはすでに回答しましたが、これは明らかに「NG」ですので、前と同じ結果です。
+- 以上から、新しいテストの結果は基本的に前のテストの結果と同じであり、前のテストでは「::first-line」のみ誤判定で「NG」となっていたということが分かりました。（[2024/01/30 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1202123488668942336)）
+- KoboのiOS版とAndroid版のテスト結果を見ると、iOS版は最新のブラウザ（たぶんiOSに入っているWebKit）で、Android版は2020年ごろのChromiumのようです。分けてもよいかもしれませんね。（[2024/01/30 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1202131967920054272)）
+-　小形様　皆さま<br/>お世話になっております。<br/>大変遅くなりましたが、iOS　koboでepubの確認を行いました（Voyagerバージョン）。（[20/02/01 @ふるまさ　Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1202426158407356436)）
+  - [kobo-iPhone](https://photos.google.com/share/AF1QipOqX38fNfdG060xHsqG-1F5dBpppajLdjwTmRySo6XU84_vKf3_oq30nhNfMqg0QA?key=MHZYX0ExTzdPVm1mdEZYS2RmMHNCREUzSU1mVkZn)
+- キャプチャー画面ありがとうございます。以下の修正をしました：
+  - 「writing-mode プロパティ vertical-rl」が「NG」とされてましたが、このテスト結果を見ると正しく縦書きになっているので「OK」です。
+  - 「@counter-style ルール」が「NG」とされてましたが、テスト結果画面で「OK.」と表示されているので（中黒がそのあとにあるのはこのテストでは正常）「OK」です。
+  - 「break-before:column プロパティ」、「break-after:column プロパティ」、「break-inside:avoid プロパティ」が「NG」とされてましたが、これらのテスト結果画面で正しく改段の制御がされている（3段組の中での強制改段と改段禁止が効いている）ので「OK」です。
+  - 「orphans1;widows1 プロパティ」、「orphans2;widows2 プロパティ」のテスト結果画面からは、「NG」「OK」が判定できません。ウインドウサイズを自由に変えて改段位置が変わるのを確認できるパソコン以外ではこのテストの判定は難しいです。「?」としました。
+  - 「hyphens プロパティ auto」が「NG」とされてましたが、テスト結果画面では正しくハイフネーションがされているのが確認できるので「OK」です。（[2024/01/30 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1202443969192271922)）
+
+
 
 ## ブック
 
@@ -73,7 +101,7 @@ html {
     - 「writing-mode プロパティ vertical-rl」が「NG」とされていたのですが、縦書きの表示になってるので「OK」です。
     - 段組関係は「段組 2段組」がNGならそのあとのテストは無意味なので「-」にしました。
     - 「break-inside:avoid プロパティ」〜「box-decoration-break:clone プロパティ」は、段組が有効でないと判定できないので「-」にしました。
-    - 「line-break プロパティ loose」〜「line-break プロパティ anywhere」は、この結果からは判定できないので「-」にしました。（このテストでは10emの幅のボックス内に「ファッション・ショー、」という11文字を入れてどこで改行が起きるかをテストしている。しかし、テスト結果を見ると文字間が詰まった詰め組になっていて、「ファッション・ショー、」の11文字が10emに収まってしまっているのでテストにならない）
+    - 「line-break プロパティ loose」〜「line-break プロパティ anywhere」は、この結果からは判定できないので「-」にしました。（このテストでは10emの幅のボックス内に「ファッション・ショー、」という11文字を入れてどこで改行が起きるかをテストしている。しかし、テスト結果を見ると文字間が詰まった詰め組になっていて、「ファッション・ショー、」の11文字が10emに収まってしまっているのでテストにならない）（[2024/01/24 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1199716114242994206)）
 
 ## Kinoppy
 
