@@ -8,4 +8,4 @@
 - [kobo-macOS-1](https://cdn.discordapp.com/attachments/1052204695998955571/1201542636151001138/2024-01-29_23.56.40.png?ex=65ca32c8&is=65b7bdc8&hm=556467f5e35789456b86ff095bf859a53c2167b440d63a601a857801d74eb02b&)
 - [kobo-macOS-2](https://cdn.discordapp.com/attachments/1052204695998955571/1201543741123596328/2024-01-30_0.04.15.png?ex=65ca33cf&is=65b7becf&hm=49fbb0258c58b26a8846cc3fe9bb955a9a38a99f2eb84af3695372aaf40c4c03&)
 - [kobo-macOS-3](https://cdn.discordapp.com/attachments/1052204695998955571/1201549163125559467/CSSFontLevel3.png?ex=65ca38dc&is=65b7c3dc&hm=52c1f3ce5c2a0dc73385399655bfc290c4c7da7241d54d9776226c4b60493ef3&)
-- [kovo-macOS-4](https://cdn.discordapp.com/attachments/1052204695998955571/1201557164507017316/CSSLogicalProp_aValsLevel1.png?ex=65ca404f&is=65b7cb4f&hm=1652383663c7c9e7a92f40f3a2e7c523bc1f60afcf01044ca7747c1515f3481d&)
+- [kobo-macOS-4](https://cdn.discordapp.com/attachments/1052204695998955571/1201557164507017316/CSSLogicalProp_aValsLevel1.png?ex=65ca404f&is=65b7cb4f&hm=1652383663c7c9e7a92f40f3a2e7c523bc1f60afcf01044ca7747c1515f3481d&)
