@@ -22,7 +22,7 @@ CSS Counter Styles Level 3の「定義済みカウンタースタイル lower-gr
   - [Kindle for PC-Windows](https://cdn.discordapp.com/attachments/1052204695998955571/1194989759102201866/175.png?ex=65c4d0f0&is=65b25bf0&hm=3d01158db5d78fb53db1de35aaf788a99ee55796769fb801b0a9776c38437239&)
   - スクリーンショットありがとうございます。これを拡大してみると、縦線だけが見えて、格子柄にはなっていないので「NG」となります。（[2024/01/10 Discord @shinyu](https://discord.com/channels/1011072514392330254/1052204695998955571/1194997557236084776)）
 - iOSでKindleの追加チェックをしているのですが、やはりWrithing-modeの指定をどうやってもsend-to-kindleでは横書きになるのは変わっていないようです。ベンダープレフィックスを付けない指定を追記しても同じです。（[2024/01/18 @田嶋淳 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1197442040720531539)）
-- Kindle iOS版アプリで、「本扉配置指定テスト　タテ」が横書きになるという問題ですが、CSS Writing Modes Level 3のテスト結果では縦書きになってます（@ふるまさ さんの最新のテスト結果でもそうなっている）。縦書きの指定方法が「本扉配置指定テスト　タテ」とCSS Writing Modes Level 3のテストとで違うのが関係しているかもしれません。<br/>「本扉配置指定テスト　タテ」では、<html … class="vrtl"> によって縦書きが指定されています。このスタイルは style-standard.css で<br/>
+  - Kindle iOS版アプリで、「本扉配置指定テスト　タテ」が横書きになるという問題ですが、CSS Writing Modes Level 3のテスト結果では縦書きになってます（@ふるまさ さんの最新のテスト結果でもそうなっている）。縦書きの指定方法が「本扉配置指定テスト　タテ」とCSS Writing Modes Level 3のテストとで違うのが関係しているかもしれません。<br/>「本扉配置指定テスト　タテ」では、<html … class="vrtl"> によって縦書きが指定されています。このスタイルは style-standard.css で<br/>
 ```
 .vrtl {
   -webkit-writing-mode: vertical-rl;
