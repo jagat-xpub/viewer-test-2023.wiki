@@ -69,7 +69,7 @@ html {
   - 「論理プロパティ max-block-size」についてはすでに回答しましたが、これは明らかに「NG」ですので、前と同じ結果です。
 - 以上から、新しいテストの結果は基本的に前のテストの結果と同じであり、前のテストでは「::first-line」のみ誤判定で「NG」となっていたということが分かりました。（[2024/01/30 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1202123488668942336)）
 - KoboのiOS版とAndroid版のテスト結果を見ると、iOS版は最新のブラウザ（たぶんiOSに入っているWebKit）で、Android版は2020年ごろのChromiumのようです。分けてもよいかもしれませんね。（[2024/01/30 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1202131967920054272)）
--　小形様　皆さま<br/>お世話になっております。<br/>大変遅くなりましたが、iOS　koboでepubの確認を行いました（Voyagerバージョン）。（[20/02/01 @ふるまさ　Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1202426158407356436)）
+- 小形様　皆さま<br/>お世話になっております。<br/>大変遅くなりましたが、iOS　koboでepubの確認を行いました（Voyagerバージョン）。（[20/02/01 @ふるまさ　Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1202426158407356436)）
   - [kobo-iPhone](https://photos.google.com/share/AF1QipOqX38fNfdG060xHsqG-1F5dBpppajLdjwTmRySo6XU84_vKf3_oq30nhNfMqg0QA?key=MHZYX0ExTzdPVm1mdEZYS2RmMHNCREUzSU1mVkZn)
 - キャプチャー画面ありがとうございます。以下の修正をしました：
   - 「writing-mode プロパティ vertical-rl」が「NG」とされてましたが、このテスト結果を見ると正しく縦書きになっているので「OK」です。
