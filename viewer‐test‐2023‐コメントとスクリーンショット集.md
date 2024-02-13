@@ -111,6 +111,11 @@ html {
 
 - BOOK☆WALKERは独自エンジンではなくブラウザエンジンなので、iOSはWebKitで、AndroidはChromiumです。AndroidのChromiumバージョンが少し古いのはKoboのAndroid版の場合と同じです。<br/>https://developer.mozilla.org/en-US/docs/Web/CSS/revert<br/>を見ると revert プロパティは Chrome 84 (2020-07-27)からです。それより少し古いChromiumが動いているということでしょう。<br/>段組についての違いは、Android版のほうは画面の大きさの関係などで段組の表示になっていないということで、段組がNGとなっていて、そのためそれ以下の段組関連テストはN/Aです。（[@shinyu 2024/02/02 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1202893995361959976)）
 
+## 超縦書
+
+- https://paper.dropbox.com/doc/EPUB--CJbnxvynVtjtZiQtCwjxladPAQ-xRvsumds960g16uyw4wIP
+
+
 ## Vivliostyle Viewer
 
 - > テストは引き受けますがどういう形を取ればよいでしょうか？テストファイルアップロード済みのURL等ありますでしょうか？（[jun_tajima 2024/02/13 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1206816178039947344)）
