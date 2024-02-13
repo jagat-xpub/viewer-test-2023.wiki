@@ -117,6 +117,7 @@ html {
   - ありがとうございます！　以下からVivliostyle Viewerで「epubcsstest_voyager」を読めます。<br/>https://vivliostyle.org/viewer/#src=https://github.com/jagat-xpub/epub-css-test/tree/main/epub-exp/epubcsstest_voyager/&bookMode=true&f=epubcfi(/6/8!)<br/>オンライン版のVivliostyle Viewerを使って、GitHub上のepubcsstest_voyagerを読み込む訳です。<br/>詳細は下記をご覧ください。<br/>https://docs.vivliostyle.org/#/ja/vivliostyle-viewer#epub （[@ogwata 2024/02/13 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1206827007187492895)）
   - @shinyu こちら、「rgb() 関数のコンマなし形式」はNGで大丈夫でしょうか？（[jun_tajima 2024/02/13 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1206850593558110278)）
     - [rgb() 関数のコンマなし形式](https://cdn.discordapp.com/attachments/1052204695998955571/1206850645743767552/IMG_3608.png?ex=65dd8240&is=65cb0d40&hm=786e8d17237ffe750876886468f21ffe416c0b0ca68ba28f19931d9d3b63a6b2&)
-  - なぜその結果になるのか不明です。テストに問題があるかもしれません。<br/>テスト結果が疑問なものは新しく別のテストを作って再テストする必要があるかもしれません。（[@shinyu 2024/02/13 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1206853471614140446)）
+  - なぜその結果になるのか不明です。テストに問題があるかもしれません。<br/>テスト結果が疑問なものは新しく別のテストを作って再テストする必要があるかもしれません。
+（[@shinyu 2024/02/13 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1206853471614140446)）
   - なるほど。再テストは今のテストを一通り終わらせてからの方が良いかと思いますのでお待ちください。<br/>@shinyu これ、margin-inline-startはNGですかね？（[jun_tajima 2024/02/13 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1206859202602082334)）
   - [margin-inline-start](https://cdn.discordapp.com/attachments/1052204695998955571/1206859295409578014/IMG_3609.png?ex=65dd8a4e&is=65cb154e&hm=4c6684f56f0a9fa2643c7f31d8d46eedd50a15863a4fbaba445c1ea4bff83c8c&)
