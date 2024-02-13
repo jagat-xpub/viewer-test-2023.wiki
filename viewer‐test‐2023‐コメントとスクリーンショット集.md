@@ -114,7 +114,7 @@ html {
 ## 超縦書
 
 - @jun_tajima 
-超縦書をepubcsstest_voyagerで再テストしました。<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=1234705026&range=H2:H7<br/>スクリーンショットをまとめました。<br/>https://paper.dropbox.com/doc/EPUB--CJbnxvynVtjtZiQtCwjxladPAQ-xRvsumds960g16uyw4wIP<br/>田嶋さんの5月のテストと比べて、以下の2項目が食い違っています。<br/>::first-line 擬似要素<br/>複数の背景画像<br/>お手数ですが、上記を旧テストファイルで再確認していただけませんか。もし同じ結果ならテストファイルが新しくなったことが食い違いの理由ということになると思います。
+超縦書をepubcsstest_voyagerで再テストしました。<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=1234705026&range=H2:H7<br/>スクリーンショットをまとめました。<br/>https://paper.dropbox.com/doc/EPUB--CJbnxvynVtjtZiQtCwjxladPAQ-xRvsumds960g16uyw4wIP<br/>田嶋さんの5月のテストと比べて、以下の2項目が食い違っています。<br/>::first-line 擬似要素<br/>複数の背景画像<br/>お手数ですが、上記を旧テストファイルで再確認していただけませんか。もし同じ結果ならテストファイルが新しくなったことが食い違いの理由ということになると思います。（[ogwata 2024/02/13 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1206966982810017813)）
 
 ## Vivliostyle Viewer
 
