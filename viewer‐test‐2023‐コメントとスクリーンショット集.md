@@ -115,6 +115,11 @@ html {
 
 - @jun_tajima 
 超縦書をepubcsstest_voyagerで再テストしました。<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=1234705026&range=H2:H7<br/>スクリーンショットをまとめました。<br/>https://paper.dropbox.com/doc/EPUB--CJbnxvynVtjtZiQtCwjxladPAQ-xRvsumds960g16uyw4wIP<br/>田嶋さんの5月のテストと比べて、以下の2項目が食い違っています。<br/>::first-line 擬似要素<br/>複数の背景画像<br/>お手数ですが、上記を旧テストファイルで再確認していただけませんか。もし同じ結果ならテストファイルが新しくなったことが食い違いの理由ということになると思います。（[ogwata 2024/02/13 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1206966982810017813)）
+- 超縦書テスト結果のスクリーンショットです。超縦書バージョン2.3.1、Windows10 Home 22H2です。
+![](https://cdn.discordapp.com/attachments/1052204695998955571/1206973208218173511/01.png?ex=65ddf465&is=65cb7f65&hm=3285a3d3c5af4b64bdc288ccfbf8722c3eb2dc4e093e97010dbf88742a57cc38&)
+
+
+
 
 ## Vivliostyle Viewer
 
