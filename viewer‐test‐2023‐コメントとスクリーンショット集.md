@@ -8,6 +8,12 @@
 - また、例えば私の担当分の中で「本扉配置指定テスト」「実ページ番号表示テスト」はCSS対応など外部環境側の仕組みに依存して実装されるようなものではないと思うのですが、ここの記述に関しては「各OSで利用できるブラウザエンジンに依拠するもの」「独自レイアウトエンジンで動作するもの」に分けて書く必然性はないようにも思えます（EPUB内部の独自記述プロパティへの対応なので）。（[2024/01/05 @田嶋淳 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1192643896430301235)）
 - 「機材名」ですが、WindowsやMacはOSのバージョンだけで十分だと思います。とくにWindowsパソコンはパーツの寄せ集めで作れるので名前は意味がないです。書かなければないなら「不明」でよいです。（[2024/01/08 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1193586894580240494)）
 - 長さの単位のテストで、中黒が表示されるかどうかはエンジンによってリストの表示の違いがあるために変わります。Chromiumでは表示されてWebKitでは表示されません。「OK」の表示があればOKです。<br/>「多分誤り」は最初に作ったepubcsstest.epubの「OK」はCSS Level 2も忠実に実装されていない独自エンジンでは信用できないためです。<br/>「多分誤り」と書いていないものも、独自エンジンのものはepubcsstest.epubの「OK」は信用できません。 epubcsstest_voyager.epubで再テストしないと正しいかどうかわからないということです。（[2024/01/08 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1193595328021147718)）
+- > なぜその結果になるのか不明です。テストに問題があるかもしれません。
+テスト結果が疑問なものは新しく別のテストを作って再テストする必要があるかもしれません。
+  - この件ですが、「rgb() 関数のコンマなし形式」はN/Aでよいとして、現時点で他にテスト結果が疑問な項目はありますでしょうか？（[ogwata  2024/02/16  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207981833199951882)）
+- 少し疑問なところが残っても、このぐらいでよいのでないでしょうか？（[shinyu 2024/02/16 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207985870460690442)）
+- 了解です。程々にしないと終わりません。（[ogwata  2024/02/16  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207986228088143923)）
+
 
 ## Kindle
 
@@ -77,6 +83,16 @@ html {
   - 「break-before:column プロパティ」、「break-after:column プロパティ」、「break-inside:avoid プロパティ」が「NG」とされてましたが、これらのテスト結果画面で正しく改段の制御がされている（3段組の中での強制改段と改段禁止が効いている）ので「OK」です。
   - 「orphans1;widows1 プロパティ」、「orphans2;widows2 プロパティ」のテスト結果画面からは、「NG」「OK」が判定できません。ウインドウサイズを自由に変えて改段位置が変わるのを確認できるパソコン以外ではこのテストの判定は難しいです。「?」としました。
   - 「hyphens プロパティ auto」が「NG」とされてましたが、テスト結果画面では正しくハイフネーションがされているのが確認できるので「OK」です。（[2024/01/30 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1202443969192271922)）
+    - > epubcsstest.epub のほうのテストでOKならばOKでよいでしょう（モダンブラウザ系の場合）
+  - そこで質問ですが、モダンブラウザ系のkobo-3は、epubcsstest.epub はNGです。この場合はviewer-test-2023表作成用で統合する際NGにしてよいのでしょうか？<br/>https://discord.com/channels/1011072514392330254/1052204695998955571/1207255973505269840<br/>（[ogwata  2024/02/14  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207255973505269840)）
+  - KoboはiOS版とAndroid版のみモダンブラウザ系です。（[shinyu 2024/02/14 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207258078073061450)）
+  - 失礼しました。ではNGに統合してよいですね（[ogwata  2024/02/14  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207273949810008115)）
+  - > KoboはiOS版とAndroid版のみモダンブラウザ系です。
+    - 上記に関連して質問です。<br/>Kobo Libra 2はテスト結果がMacやWindowsと近似しているので、iOS（kobo-1）、Android（kobo-2）から区別して「kobo-3」にしましたが、あらためて考えてみるとAndroidです。本当に「kobo-3」に入れてしまってよいでしょうか？<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=396838262&range=H2:H7（[ogwata  2024/02/14  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207320729784422410)）
+  - Kobo Libra 2というのは専用端末ですね？　たとえその専用端末のOSにAndroidが使われていてもAndroid版のKoboアプリとは違うものです。アプリのバージョンの欄をみると、Android版アプリ（F列）は9.4.8.1で、kobo-3（H〜K）はすべて4.37.* で別の系統であることが分かります。（[shinyu 2024/02/14 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207322634530979871)）
+
+
+
 
 ## ブック
 
@@ -107,6 +123,14 @@ html {
 
 - Kinoppy のテストで、テストの誤判定でのOKが多いようだったので、epubcsstest_voyager のCSSテストをご判定が起きないように修正をして、Kinoppy Windows版で再テストしました。EPUBリーダー表示チェックのスプレッドシートのKinoppyのWindowsのテストを１列追加しました。「村上（最新epubcsstest_voyagerで再テスト）」と記入。OKだったのは、ほとんどNGになってます。（[2023/12/07 @shinyu Diccord](https://discord.com/channels/1011072514392330254/1052204695998955571/1182265492174536756)）
 
+## Voyager
+
+- 「viewer-test-2023表作成用」の整理を続けています。<br/>テストファイルepubcsstest_voyagerは、Voyagerでは使われていないように思いますが、その理由はなんでしょう？<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=272285188&range=C2:H7 （[ogwata  2024/02/16  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207974965333459014)）
+- VoyagerのAndroid版アプリとWindowsでのテスト（仁科さんによる2023/07/23の）ですが、これはepubcsstest_voyagerを使ったもののはずです。（[shinyu 2024/02/16 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207977775768666113)）
+- 今週末作業進めます。voyagerはwindowsは村上さんおっしゃる通りです（[Wabun001 2024/02/16  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207980289251344384)）
+
+
+
 ## BOOK☆WALKER
 
 - BOOK☆WALKERは独自エンジンではなくブラウザエンジンなので、iOSはWebKitで、AndroidはChromiumです。AndroidのChromiumバージョンが少し古いのはKoboのAndroid版の場合と同じです。<br/>https://developer.mozilla.org/en-US/docs/Web/CSS/revert<br/>を見ると revert プロパティは Chrome 84 (2020-07-27)からです。それより少し古いChromiumが動いているということでしょう。<br/>段組についての違いは、Android版のほうは画面の大きさの関係などで段組の表示になっていないということで、段組がNGとなっていて、そのためそれ以下の段組関連テストはN/Aです。（[@shinyu 2024/02/02 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1202893995361959976)）
@@ -115,8 +139,9 @@ html {
 
 - @jun_tajima 
 超縦書をepubcsstest_voyagerで再テストしました。<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=1234705026&range=H2:H7<br/>スクリーンショットをまとめました。<br/>https://paper.dropbox.com/doc/EPUB--CJbnxvynVtjtZiQtCwjxladPAQ-xRvsumds960g16uyw4wIP<br/>田嶋さんの5月のテストと比べて、以下の2項目が食い違っています。<br/>::first-line 擬似要素<br/>複数の背景画像<br/>お手数ですが、上記を旧テストファイルで再確認していただけませんか。もし同じ結果ならテストファイルが新しくなったことが食い違いの理由ということになると思います。（[ogwata 2024/02/13 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1206966982810017813)）
-- 超縦書テスト結果のスクリーンショットです。超縦書バージョン2.3.1、Windows10 Home 22H2です。
-![](https://cdn.discordapp.com/attachments/1052204695998955571/1206973208218173511/01.png?ex=65ddf465&is=65cb7f65&hm=3285a3d3c5af4b64bdc288ccfbf8722c3eb2dc4e093e97010dbf88742a57cc38&)
+- 超縦書テスト結果のスクリーンショットです。超縦書バージョン2.3.1、Windows10 Home 22H2です。（[jun_tajima 2024/02/13 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1206973208431955968)）
+  - [その1](https://cdn.discordapp.com/attachments/1052204695998955571/1206973208218173511/01.png?ex=65ddf465&is=65cb7f65&hm=3285a3d3c5af4b64bdc288ccfbf8722c3eb2dc4e093e97010dbf88742a57cc38&)
+  - [その2](https://cdn.discordapp.com/attachments/1052204695998955571/1206973207777902592/02.png?ex=65ddf465&is=65cb7f65&hm=25f0d5e195884ed5c5c8f407d07990f090cb43e4af87d134ca76f1229b973f5f&)
 
 
 
@@ -131,3 +156,13 @@ html {
 （[@shinyu 2024/02/13 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1206853471614140446)）
   - なるほど。再テストは今のテストを一通り終わらせてからの方が良いかと思いますのでお待ちください。<br/>@shinyu これ、margin-inline-startはNGですかね？（[jun_tajima 2024/02/13 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1206859202602082334)）
   - [margin-inline-start](https://cdn.discordapp.com/attachments/1052204695998955571/1206859295409578014/IMG_3609.png?ex=65dd8a4e&is=65cb154e&hm=4c6684f56f0a9fa2643c7f31d8d46eedd50a15863a4fbaba445c1ea4bff83c8c&)
+  - > @shinyu こちら、「rgb() 関数のコンマなし形式」はNGで大丈夫でしょうか？
+    - すみません、epubcsstest_voyager.epub でのこのテストの結果が「--」と表示されるのは、わざとでした。Voyagerで「rgb() 関数のコンマなし形式」があるとエラーが起きてテストができなかったために、このテストは無効にして常に「--」と表示するようにしてました。 （[shinyu 2024/02/14 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207151420575318067)）
+  - なるほど、ということはepubcsstest_voyager.epub における「rgb() 関数のコンマなし形式」は全て「N/A」に変更しないといけませんね。<br/>@shinyu<br/>質問ですが、「rgb() 関数のコンマなし形式」もテストを書き直しますか？（[ogwata  2024/02/14  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207237612071428096)）
+  - epubcsstest.epub のほうのテストでOKならばOKでよいでしょう（モダンブラウザ系の場合）（[shinyu 2024/02/14 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207237873217183774)）
+  - 了解です。epubcsstest_voyager.epubによるテストでは「N/A」としておき、viewer-test-2023表作成用で統合する際、epubcsstest.epub のテストでOKならば「OK」とし、解説でその旨説明するようにしましょう。（[ogwata  2024/02/14  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207238721343332382）
+  - 「EPUBリーダー表示チェック」で、epubcsstest_voyager.epubによる再テストのうち「rgb() 関数のコンマなし形式」の項目は、Kindle等も含め全てN/Aに変更しようと思います。
+
+
+
+
