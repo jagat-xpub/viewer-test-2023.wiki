@@ -98,8 +98,9 @@ html {
 ## ブック
 
 - iOS版のブックに関しては私もバージョンはわからないので記入していません。OSバージョンと連動でいいのでは。（[2024/01/24 @田嶋淳 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1199494705541562428)）
-- @shinyu 
-EPUBリーダー表示チェックのうち、同じmacなのに本体やOSが違うと結果が異なってしまう項目の背景色を淡黄色にしました。<br/>これらの結果を、どのように1つに統合すればよいのか、そもそもこの結果は正しいのか、村上さんに確認してもらいたいと思っています。<br/>どうかお願いします。 （[ogwata  2024/02/08  Discord](https://discord.com/channels/1011072514392330254/1204704661655916615/1205072786528276500)）
+
+- @shinyu <br/>Appleのブックについて、①MacBook Pro 13-inch, 2019, Four Thunderbolt 3 portsと②MacBookAir M2 2022の2機種を対象に、新旧のテストファイルで再テストしてみました。すると、5月に私がおこなったテストは不十分であったことが分かりました。<br/>（すみません、まずは第2章の範囲内だけです。田嶋さん、仁科さん、必要であれば追加しますが、どうでしょう？）<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=212733997&range=L2:O7<br/>NGのものだけスクリーンショットをまとめました。<br/>https://paper.dropbox.com/doc/EPUBApple--CJAnR12zbxlff7G2~edq3GLIAQ-rwaEapgWsDLuUp97oawuS<br/>以上、ご確認ください。（[ogwata  2024/02/07  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1204704661655916615)）
+- @shinyu<br/>EPUBリーダー表示チェックのうち、同じmacなのに本体やOSが違うと結果が異なってしまう項目の背景色を淡黄色にしました。<br/>これらの結果を、どのように1つに統合すればよいのか、そもそもこの結果は正しいのか、村上さんに確認してもらいたいと思っています。<br/>どうかお願いします。 （[ogwata  2024/02/08  Discord](https://discord.com/channels/1011072514392330254/1204704661655916615/1205072786528276500)）
 - WebKitのバージョン（＝Safariのバージョン）が違えば結果が違います。たとえば @counter-style がサポートされたのは Safari 17 (2023年9月)からです。 See: https://developer.mozilla.org/en-US/docs/Web/CSS/@counter-style#browser_compatibility（[shinyu 2024/02/14 Discord](https://discord.com/channels/1011072514392330254/1204704661655916615/1207176941480714271)）
 
 ## MURASAKI
