@@ -98,6 +98,9 @@ html {
 ## ブック
 
 - iOS版のブックに関しては私もバージョンはわからないので記入していません。OSバージョンと連動でいいのでは。（[2024/01/24 @田嶋淳 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1199494705541562428)）
+- @shinyu 
+EPUBリーダー表示チェックのうち、同じmacなのに本体やOSが違うと結果が異なってしまう項目の背景色を淡黄色にしました。<br/>これらの結果を、どのように1つに統合すればよいのか、そもそもこの結果は正しいのか、村上さんに確認してもらいたいと思っています。<br/>どうかお願いします。 （[ogwata  2024/02/08  Discord](https://discord.com/channels/1011072514392330254/1204704661655916615/1205072786528276500)）
+- WebKitのバージョン（＝Safariのバージョン）が違えば結果が違います。たとえば @counter-style がサポートされたのは Safari 17 (2023年9月)からです。 See: https://developer.mozilla.org/en-US/docs/Web/CSS/@counter-style#browser_compatibility（[shinyu 2024/02/14 Discord](https://discord.com/channels/1011072514392330254/1204704661655916615/1207176941480714271)）
 
 ## MURASAKI
 
