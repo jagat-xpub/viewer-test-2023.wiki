@@ -175,5 +175,9 @@ html {
   - 「EPUBリーダー表示チェック」で、epubcsstest_voyager.epubによる再テストのうち「rgb() 関数のコンマなし形式」の項目は、Kindle等も含め全てN/Aに変更しようと思います。
 
 
+## Thorium Reader
+
+- @ふるまさ<br/>Thorium Readerで、「rgb() 関数のコンマなし形式」がNGになっていますが、田嶋さんのテストではOKです。OSが異なるだけでこの項目のみNGになるのは、ちょっと不思議です。<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=1485835292&range=G45<br/>お忙しいところ申し訳ありませんが、テストファイルepubcsstest.epubで再確認していただけないでしょうか。<br/>また、NGの場合はスクリーンショットもお願いいたします。（[ogwata 2024/02/23 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1210253309911240815)）
+  - おはようございます。<br/>返信が遅くなり申し訳ありません。<br/>私のPCで確認したところ「OK」の表示にはなっていませんでした。<br/>キャプチャー画面を添付させていただきます。ご確認のほどよろしくお願いいたします。<br/>https://discord.com/channels/1011072514392330254/1052204695998955571/1211159597960790097 （[ふるまさ 2024/02/24 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1210715200035102830)）
 
 
