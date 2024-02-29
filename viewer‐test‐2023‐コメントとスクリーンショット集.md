@@ -58,6 +58,11 @@ html {
 - お疲れ様です。<br/>iOS　Kindleでepubの確認を行いました（Voyagerバージョン含めすべてsend-to-kindleを使ってiPhoneに移管）。<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit#gid=0<br/>私のOK・NGが間違えていると思いますので、キャプチャー画面をアルバムに置きました。<br/>https://photos.app.goo.gl/Yfx7LdnHru4QaFbMA<br/>（[2024/01/21 @ふるまさ Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1198524360370176070)）
   - [Kindle-iPhone](https://photos.app.goo.gl/gANPS1SW8SyAhEH57)
   - キャプチャー画面ありがとうございます。表の私のチェックしたKindleのところに説明を書いたとおり、灰色で「OK」と表示されたのはNGとしなくてはなりません（「@supportsルール」など灰色のOKなのでNG）。それから、長さの単位のテストでは、長方形の枠の幅が横幅いっぱいならNGです（rem以外はNG）。<br/>そのようにしてテスト結果を見ると、私がチェックしてiPadOSでのテスト結果とほぼ同じ結果です。唯一、「::first-line擬似要素」がOKなのが私のiPadOSの結果と違うようです。（[2024/01/21 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1198533550308335726)）
+- @Wabun001<br/>2つ質問があります（黄色のセル背景色）。
+  - ①Kindle for PCのアプリのバージョンを記入願います。<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=0&range=P5
+  - ②以下のアプリのバージョンが複数の機種が記入されています。これは「チェック端末名」にあるKindle Paperwhite Signature Edition(第11世代)以外に、Kindle Paperwhite (第7世代)でもテストをしたという意味でしょうか。もしそうだとしたら、どのテストが前者で、どのテストが後者かを教えてもらえませんか？　ついでに複数の機種にした理由もお教えください。<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=0&range=I5 （[ogwata 2024/02/27 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1212037976004231259)）
+- ①バージョンを記載しました。<br/>②以前小形さんに口頭で説明しましたが、Kindle Paperwhite Signature Edition(第11世代)の画面表示ができなくなったからです。Kindle Paperwhite (第7世代)のテスト対象は当該列の198行目を見てください（[Wabun 2024/02/29 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1212567999991517274)）
+- ご説明ありがとうございます。何度もすみませんでした。ところで、Kindle Paperwhite Signature Editionのバージョンは分かりませんでしょうか？（[ogwata 2024/02/29 Discord](https://discord.com/channels/1011072514392330254/1212582602498637854/1212639753464193064)）
 
 
 ## kobo
