@@ -176,7 +176,7 @@ html {
   </ul>
 </section>
 ```
-- これで、:root擬似クラスが機能している場合には`visibility: visible`が適用されて「OK」が表示され、そうでない場合には`visibility: hidden`が適用され「OK」が非表示になるはずです。しかし、`visibility: hidden`が機能しない場合は常に「OK」が表示されるため、誤判定になります。（Shinyu 2024/03/13 Discord）
+- これで、:root擬似クラスが機能している場合には`visibility: visible`が適用されて「OK」が表示され、そうでない場合には`visibility: hidden`が適用され「OK」が非表示になるはずです。しかし、`visibility: hidden`が機能しない場合は常に「OK」が表示されるため、誤判定になります。（[Shinyu 2024/03/13 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1217420182444576809)）
 
 ## Voyager
 
