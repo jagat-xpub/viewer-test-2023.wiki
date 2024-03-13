@@ -154,6 +154,30 @@ html {
 
 - Kinoppy のテストで、テストの誤判定でのOKが多いようだったので、epubcsstest_voyager のCSSテストをご判定が起きないように修正をして、Kinoppy Windows版で再テストしました。EPUBリーダー表示チェックのスプレッドシートのKinoppyのWindowsのテストを１列追加しました。「村上（最新epubcsstest_voyagerで再テスト）」と記入。OKだったのは、ほとんどNGになってます。（[2023/12/07 @shinyu Diccord](https://discord.com/channels/1011072514392330254/1052204695998955571/1182265492174536756)）
 
+- > 各CSSモジュールでのチェックする機能の選定は、EPUBリーダーでテストする意味があるかを考えて選んでます。「CSS Level 2, latest revision」(CSS2.1)などすべてチェックするのは大変ですので省いてます。（…）EPUB3をサポートするEPUBリーダーならCSS2.1などのサポートは当然だから必要ないだろうと考えていたというのもあります。（実際はCSS2.1のサポートも不完全で、そのためにCSS2.1の機能が使えるのを前提に作ったテストでは誤判定になるという問題がわかったのですが）（2023/12/30 Shinyu Discord）
+
+- @Sinyu この「CSS2.1のサポートも不完全」とは独自エンジン系のリーダーを指すのでしょうが、具体的にどのリーダーなのでしょう？<br/>誤判定の件を説明する際、よい例になりそうなので経緯を教えてもらえませんか。（ogwata 2024/03/12 Discord）
+
+- Kinoppyのテストで、epubcsstest.epubを使ったテスト結果で「OK」となって、epubcsstest_voyger.epubを使ったテスト結果で「NG」となっているのが、そのような誤判定の例です。<br/>epubcsstest.epub の多くのテストは、CSS2.1のプロパティである`visibility`を使っています。たとえば、Selector 3の「:root擬似クラス」のテストは次のようになっています：
+
+```css
+<style>
+.OK {
+  visibility: hidden;
+}
+:root #root-pseudo .OK {
+  visibility: visible;
+}
+</style>
+<section id="root-pseudo">
+  <h2>:root 擬似クラス</h2>
+  <ul>
+    <li><span class="OK">OK</span></li>
+  </ul>
+</section>
+```
+- これで、:root擬似クラスが機能している場合には`visibility: visible`が適用されて「OK」が表示され、そうでない場合には`visibility: hidden`が適用され「OK」が非表示になるはずです。しかし、`visibility: hidden`が機能しない場合は常に「OK」が表示されるため、誤判定になります。
+
 ## Voyager
 
 - 「viewer-test-2023表作成用」の整理を続けています。<br/>テストファイルepubcsstest_voyagerは、Voyagerでは使われていないように思いますが、その理由はなんでしょう？<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=272285188&range=C2:H7 （[ogwata  2024/02/16  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207974965333459014)）
