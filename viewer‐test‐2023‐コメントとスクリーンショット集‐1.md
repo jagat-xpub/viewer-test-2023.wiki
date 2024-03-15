@@ -147,8 +147,8 @@ html {
 
 ## MURASAKI
 
-- 引き続き、ブックと同じタイプであるMURASAKIのテストに取りかかっています。MURASAKIをMacBook Proで新旧のテストファイルで表示させた結果を追記しました。（ブックと違い、こちらは以前のテスト結果とあまり変わりません）<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=610814699&range=E2:F7<br/>キャプチャは下記のとおりです。<br/>https://paper.dropbox.com/doc/EPUBMURASAKI--CJGx5kP_wMCHtkdgqL1Rw17UAQ-rwaEapgWsDLuUp97oawuS（[ogwata 2024/02/08 Discord](https://discord.com/channels/1011072514392330254/1204704661655916615/1205132033605640202)）
-- WebKitのバージョン（＝Safariのバージョン）が違えば結果が違います。たとえば @counter-style がサポートされたのは Safari 17 (2023年9月)からです。 See: https://developer.mozilla.org/en-US/docs/Web/CSS/@counter-style#browser_compatibility（[shinyu 2024/02/14 Discord](https://discord.com/channels/1011072514392330254/1204704661655916615/1207176941480714271)）
+- 引き続き、ブックと同じタイプであるMURASAKIのテストに取りかかっています。MURASAKIをMacBook Proで新旧のテストファイルで表示させた結果を追記しました。（ブックと違い、こちらは以前のテスト結果とあまり変わりません）<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=610814699&range=E2:F7<br/>キャプチャは下記のとおりです。<br/><https://paper.dropbox.com/doc/EPUBMURASAKI--CJGx5kP_wMCHtkdgqL1Rw17UAQ-rwaEapgWsDLuUp97oawuS>（[ogwata 2024/02/08 Discord](https://discord.com/channels/1011072514392330254/1204704661655916615/1205132033605640202)）
+- WebKitのバージョン（＝Safariのバージョン）が違えば結果が違います。たとえば @counter-style がサポートされたのは Safari 17 (2023年9月)からです。 See: <https://developer.mozilla.org/en-US/docs/Web/CSS/@counter-style#browser_compatibility>（[shinyu 2024/02/14 Discord](https://discord.com/channels/1011072514392330254/1204704661655916615/1207176941480714271)）
 
 
 ## honto
