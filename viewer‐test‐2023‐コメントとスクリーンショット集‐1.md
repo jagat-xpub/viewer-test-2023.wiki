@@ -123,9 +123,8 @@ html {
   - 「break-before:column プロパティ」、「break-after:column プロパティ」、「break-inside:avoid プロパティ」が「NG」とされてましたが、これらのテスト結果画面で正しく改段の制御がされている（3段組の中での強制改段と改段禁止が効いている）ので「OK」です。
   - 「orphans1;widows1 プロパティ」、「orphans2;widows2 プロパティ」のテスト結果画面からは、「NG」「OK」が判定できません。ウインドウサイズを自由に変えて改段位置が変わるのを確認できるパソコン以外ではこのテストの判定は難しいです。「?」としました。
   - 「hyphens プロパティ auto」が「NG」とされてましたが、テスト結果画面では正しくハイフネーションがされているのが確認できるので「OK」です。（[2024/01/30 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1202443969192271922)）
-    - > epubcsstest.epub のほうのテストでOKならばOKでよいでしょう（モダンブラウザ系の場合）
----
-- そこで質問ですが、モダンブラウザ系のkobo-3は、epubcsstest.epub はNGです。この場合はviewer-test-2023表作成用で統合する際NGにしてよいのでしょうか？<br/>https://discord.com/channels/1011072514392330254/1052204695998955571/1207255973505269840<br/>（[ogwata  2024/02/14  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207255973505269840)）
+- > epubcsstest.epub のほうのテストでOKならばOKでよいでしょう（モダンブラウザ系の場合）
+  - そこで質問ですが、モダンブラウザ系のkobo-3は、epubcsstest.epub はNGです。この場合はviewer-test-2023表作成用で統合する際NGにしてよいのでしょうか？<br/>https://discord.com/channels/1011072514392330254/1052204695998955571/1207255973505269840<br/>（[ogwata  2024/02/14  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207255973505269840)）
 - KoboはiOS版とAndroid版のみモダンブラウザ系です。（[shinyu 2024/02/14 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207258078073061450)）
 - 失礼しました。ではNGに統合してよいですね（[ogwata  2024/02/14  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207273949810008115)）
 - > KoboはiOS版とAndroid版のみモダンブラウザ系です。
