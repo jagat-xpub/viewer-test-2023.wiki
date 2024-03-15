@@ -129,7 +129,7 @@ html {
 - 失礼しました。ではNGに統合してよいですね（[ogwata  2024/02/14  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207273949810008115)）
 ---
 - > KoboはiOS版とAndroid版のみモダンブラウザ系です。
-- 上記に関連して質問です。<br/>Kobo Libra 2はテスト結果がMacやWindowsと近似しているので、iOS（kobo-1）、Android（kobo-2）から区別して「kobo-3」にしましたが、あらためて考えてみるとAndroidです。本当に「kobo-3」に入れてしまってよいでしょうか？<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=396838262&range=H2:H7（[ogwata  2024/02/14  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207320729784422410)）
+- 上記に関連して質問です。<br/>Kobo Libra 2はテスト結果がMacやWindowsと近似しているので、iOS（kobo-1）、Android（kobo-2）から区別して「kobo-3」にしましたが、あらためて考えてみるとAndroidです。本当に「kobo-3」に入れてしまってよいでしょうか？<br/><https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=396838262&range=H2:H7>（[ogwata  2024/02/14  Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207320729784422410)）
 - Kobo Libra 2というのは専用端末ですね？　たとえその専用端末のOSにAndroidが使われていてもAndroid版のKoboアプリとは違うものです。アプリのバージョンの欄をみると、Android版アプリ（F列）は9.4.8.1で、kobo-3（H〜K）はすべて4.37.* で別の系統であることが分かります。（[shinyu 2024/02/14 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1207322634530979871)）
 ---
 - @Wabun001<br/>kobo  Libra 2のアプリバージョン欄を、「4.37.21586（42535ad976, 2023/07/06）」のように記入されています。これについて質問です。<br/>https://docs.google.com/spreadsheets/d/1xKDlL4TrMHMa1qq2QsWcXLEGMPjx-JWcTdaw_8KkftE/edit?pli=1#gid=396838262&range=H5<br/>これはテストの途中でアップデートしたことを表しているように思いますが、アップデートした理由はなんでしょう。註に書いておきたいので、その事情をお教えいただけませんか？（[ogwata 2024/02/23 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1210256628054499379)）
