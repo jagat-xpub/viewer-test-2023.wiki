@@ -173,7 +173,6 @@ html {
   - [Kinoppy-Windows-first-letter疑似要素関連（epubcsstest.epub-誤判定）](https://cdn.discordapp.com/attachments/1052204695998955571/1193849130016059392/Kinoppy_firstletter.png?ex=65c9e525&is=65b77025&hm=914162d86b3090f972e8d7422f542cab2032de72cae23962df1ef7c89b73cdbc&)
   - epubcsstest.epub で「OK」と表示されるのは、誤判定と考えられます。正しく判定されるように修正した epubcsstest_voyager.epub のほうではOKにならないはずです。（[2024/01/08 @shinyu Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1193858252992167948)）
   - なるほど。そのようですね。（[2024/01/08 @田嶋淳 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1193877951750615080)）
-  - [Kinoppy-Windows-first-letter疑似要素関連（epubcsstest_voyager.epub）](https://cdn.discordapp.com/attachments/1052204695998955571/1193877951515742318/Kinoppy_first_letter.png?ex=65c9fffc&is=65b78afc&hm=340267c664bb40f795935e9046f94fe4eb5623cdaa309e0f902caf603d4711fa&)
 ---
 - Kinoppy のテストで、テストの誤判定でのOKが多いようだったので、epubcsstest_voyager のCSSテストをご判定が起きないように修正をして、Kinoppy Windows版で再テストしました。EPUBリーダー表示チェックのスプレッドシートのKinoppyのWindowsのテストを１列追加しました。「村上（最新epubcsstest_voyagerで再テスト）」と記入。OKだったのは、ほとんどNGになってます。（[2023/12/07 @shinyu Diccord](https://discord.com/channels/1011072514392330254/1052204695998955571/1182265492174536756)）
 ---
