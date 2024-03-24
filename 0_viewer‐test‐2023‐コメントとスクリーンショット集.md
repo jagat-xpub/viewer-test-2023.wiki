@@ -61,6 +61,11 @@ img.gaiji-wide {
 - Kindleでどうして段落先頭の画像が`display: inline-block`だとこのようなレイアウトになるのかは謎です。img要素は、display: inlineでもinline-blockでも同じ結果になるべきものです。（img要素はデフォルトでは display: inline。どうして電書協ガイドのCSSでinline-blockにしているのかは分かりません。display:inlineのままでは問題が起きるビュワーがある？）<br/>Kindle＋電書協ガイドのCSSでこの問題が起きて困っているということを関係者たちに知ってもらうためにこのテストは残すべきでしょう（[Shinyu 2023/06/27 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1123159072389206126)）
 - 承知しました。では残します。電書協ガイドでinline-blockとしている理由は、角川のXXXXさん？　などがご存じかと思うのですが、個人として関わりがなく、聞けないのが残念です。ちなみにこれはKindle PaperwhiteなどモノクロのKindle ビューワではこの現象は発生していませんでした。Kindleの問題としてもあるのでしょうね。<br/>
 大変勉強になりました。ありがとうございます。引き続きよろしくお願いいたします。（[wabun001 2023/06/27 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1123161459979989136)）
+- おっと、どうしましょう？　テストをやり直す？<https://forest.watch.impress.co.jp/docs/news/1526058.html>（[ogwata 2023/08/25 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1144496639772463204)）
+- これはテストし直しですね。楽しみでもある。仁科がやっておきます。（[wabun001 2023/08/25 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1144496843091345418)）
+- Windows版 Kindle for PC 2.0.1 を試してみたのですが、CSSサポートについては改善していないようです（前のバージョン 1.40.1 と同じよう）。Mac版のメジャーアップデートもあまり期待できなさそう。（[Shinyu 2023/09/25 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1155753594990108713)）
+- Kinoppy の iOS版アプリと Windows でのCSSサポートのテストの結果、"OK" が多いのですが、誤判定ではないかと思います。Voyager用に修正したテスト epubcsstest_voyager.epub で再テストするとよいです。（[Shinyu 2023/09/25 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1155756036154736660)）
+
 
 ## Romancer
 
