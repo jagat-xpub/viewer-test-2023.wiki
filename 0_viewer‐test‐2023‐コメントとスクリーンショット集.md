@@ -106,6 +106,3 @@ img.gaiji-wide {
 - epubcsstest_voyager.epub（EPUBリーダーのCSS仕様適合性テスト　Voyager用）、なんとかできました。<br/>GitHubリポジトリ https://github.com/jagat-xpub/epub-css-test のepub（中身はepub-exp）フォルダに入れました。<br/>ロマンサーにアップしました。URLは前と同じ<https://r.binb.jp/epm/e1_307579_11072023165817><br/>（ブラウザで前に開いたことがあると、ブラウザのストレージをクリアしないと前のものが表示されるようです。ちょっとめんどう。）（[Shinyu 2023/07/14 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1129072050972151818)）
 - 村上さんありがとうございます。<br/>キャッシュの更新ですが、F5を押して、添付画像になりました。これで大丈夫かと思いますが、念のために。（前回確認した画面と同じです。Win10 Chrome）<br/>今週末にまとめてテストする予定です。エクセルのチェック表も田嶋さんの確認もらったので、この後更新します。<br/>よろしくお願いします！（[wabun001  2023/07/14 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1129073667616292995)）
 ![image](https://github.com/jagat-xpub/viewer-test-2023/assets/31482860/1eb1d172-0b92-4ba7-8d8f-50cfe49e7e5d)
-
-
-- 
