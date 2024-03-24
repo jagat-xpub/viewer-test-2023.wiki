@@ -53,7 +53,8 @@ img.gaiji-wide {
 </style>
 ```
 ![2023-06-27_16 10 41](https://github.com/jagat-xpub/viewer-test-2023/assets/31482860/12c65667-2b5d-4fed-99b6-b5cb03003b57)
-- （[Shinyu 2023/06/27 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1123151237425143848)）
+
+（[Shinyu 2023/06/27 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1123151237425143848)）
 - 村上さん　ありがとうございました！　これは見事に修正されますね。これは大変助かります。<br/>元のinline-blockの記述ですが、電書協ガイドのCSSのママですね。CSS 機能一覧 （電書協ガイド ver.1.1.3 ［2015/01/01 更新］）でも添付画像のように記されています。<br/>また、ガイド ver.1.1.3 の仕様書で関係のありそうな記述は、P67に下記があるだけでした。<br/>
 ーーーーーーーーーーーーーーー<br/>・ボックスの種類<br/>【CSS class】<br/>class="display-none" : 要素を { display: none; } に指定<br/>class="display-inline" : 要素を { display: inline; } に指定<br/>class="display-inline-block" : 要素を { display: inline-block; } に指定<br/>class="display-block" : 要素を { display: block; } に指定<br/>ーーーーーーーーーーーーーーー<br/>
 ![image](https://github.com/jagat-xpub/viewer-test-2023/assets/31482860/d343b1d2-30ff-447d-b34c-f3dc22441b29)
