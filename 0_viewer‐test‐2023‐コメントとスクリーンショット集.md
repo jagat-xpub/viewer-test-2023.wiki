@@ -64,8 +64,14 @@ img.gaiji-wide {
 - おっと、どうしましょう？　テストをやり直す？<https://forest.watch.impress.co.jp/docs/news/1526058.html>（[ogwata 2023/08/25 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1144496639772463204)）
 - これはテストし直しですね。楽しみでもある。仁科がやっておきます。（[wabun001 2023/08/25 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1144496843091345418)）
 - Windows版 Kindle for PC 2.0.1 を試してみたのですが、CSSサポートについては改善していないようです（前のバージョン 1.40.1 と同じよう）。Mac版のメジャーアップデートもあまり期待できなさそう。（[Shinyu 2023/09/25 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1155753594990108713)）
-- Kinoppy の iOS版アプリと Windows でのCSSサポートのテストの結果、"OK" が多いのですが、誤判定ではないかと思います。Voyager用に修正したテスト epubcsstest_voyager.epub で再テストするとよいです。（[Shinyu 2023/09/25 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1155756036154736660)）
 
+## Kinoppy
+
+- Kinoppy用にEPUBを2分割してそれぞれ読み込ませると両方のEPUBでKinoppyが落ちるんですが･･･（涙（[jun_tajima 2023/05/29 Discord(https://discord.com/channels/1011072514392330254/1052204695998955571/1112565506214469692)）
+- iOS版Kinoppy用分割テストファイル「epubcsstest-1_for_kinoppy.epub」および「epubcsstest-2_for_kinoppy.epub」をGitHubにアップロードしました。なお、以下のテストのXhtmlファイルを含むデータを読み込むと落ちる現象が見られたため、それらを含めない形でパッケージ化しました。含められなかったテストは全てNG扱いでよいかと思います。テストよろしくお願いいたします。（[jun_tajima 2023/05/29 Discord(https://discord.com/channels/1011072514392330254/1052204695998955571/1112601415429394522)）
+  - CSS Custom Properties for Cascading Variables Module Level 1（css-variables-1.xhtml）
+  - Selectors Level 4（selectors-4.xhtml）
+- Kinoppy の iOS版アプリと Windows でのCSSサポートのテストの結果、"OK" が多いのですが、誤判定ではないかと思います。Voyager用に修正したテスト epubcsstest_voyager.epub で再テストするとよいです。（[Shinyu 2023/09/25 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1155756036154736660)）
 
 ## Romancer
 
