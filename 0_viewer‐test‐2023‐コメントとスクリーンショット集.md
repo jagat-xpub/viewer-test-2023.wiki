@@ -1,3 +1,29 @@
+## テスト全体のこと
+
+- チェックシート、あとは明日各ストア用に複製するところまで行きましたが、チェック作業中に何点か気がついたところがありましたので報告しておきます。
+1. CSS Writing Modes Level3のテストでページ自体が縦書きにならないのでtext-orientationのテストができない。電書協ガイドの縦書き指定は効いているのでおそらくプリフィックスが無いと効かない模様。
+2. @counter-style ルールがNGの際に説明がないとわからない。
+3. text-spacingの「〜許容」と「必ず〜」の違いがほぼ判別できない。これは前回のテストでも手こずったのを思い出した。テストデータの作り方で判別できるようになるのかどうか。
+（[jun_tajima 2023/05/09 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1105464703704104991)）
+> 1. CSS Writing Modes Level3のテストでページ自体が縦書きにならないのでtext-orientationのテストができない。電書協ガイドの縦書き指定は効いているのでおそらくプリフィックスが無いと効かない模様。
+- この「CSS仕様適合性テスト」の目的は「各社のEPUBリーディングシステムが現行のCSS仕様をどれだけサポートしているのか、-epub- 接頭辞付きプロパティはもう使わなくてよいのか」をテストするものなので、EPUBリーダーによって「プリフィックスが無いと効かない」ことが分かるのはテストの意図通りです。プリフィックスなしのwriting-modeをサポートしていないEPUBリーダーなら、プリフィックスなしのtext-orientationもサポートしていないでしょう。
+もしプリフィックスありの場合のテストも必要であれば、「CSS仕様適合性テスト」とは別にプリフィックス付きのテストも追加するとよいかと思います。
+> 2. @counter-style ルールがNGの際に説明がないとわからない。
+- OKであれば「OK.」と表示され、それ以外の表示（「1.」と表示される）はNGなのですが、分かりにくいですね。
+> 3. text-spacingの「〜許容」と「必ず〜」の違いがほぼ判別できない。これは前回のテストでも手こずったのを思い出した。テストデータの作り方で判別できるようになるのかどうか。
+- 行長が固定のボックス内で行末にかかるところに句読点を入れたテストで違いがわかるようにできます。Vivliostyleのテスト用にそのようなサンプルを作りました。（text-spacingとhanging-punctuationの行末の設定の組み合わせをテスト）
+
+
+テストサンプル:
+https://github.com/vivliostyle/vivliostyle.js/blob/master/packages/core/test/files/text-spacing/ts-hp-allow-force-end.html
+
+Vivliostyle Viewerでテスト:
+https://vivliostyle.org/viewer/#src=https://github.com/vivliostyle/vivliostyle.js/blob/master/packages/core/test/files/text-spacing/ts-hp-allow-force-end.html
+![ec4a5b2ce5d89bd2](https://github.com/jagat-xpub/viewer-test-2023/assets/31482860/e011ff25-2c2a-49d8-86ea-4f2e2342eef5)
+
+（[shinyu 2023/05/10 Discord](https://discord.com/channels/1011072514392330254/1052204695998955571/1105673983921246358)）
+
+
 ## Kindle
 
 - Kindle Previewerで、段落先頭の外字画像の配置の問題を調べました。
